@@ -1,0 +1,10 @@
+{
+  "ENV": "dev",
+  "REGION": "ap-south-1",
+  "KEY_NAME": "tech-eazy-key",
+  "SECURITY_GROUP": "tech-eazy-sg-dev",
+  "INSTANCE_TYPE": "t2.micro",
+  "REPO_URL": "https://github.com/Trainings-TechEazy/test-repo-for-devops.git",
+  "BRANCH": "main",
+  "SHUTDOWN_TIMER": 60
+}
