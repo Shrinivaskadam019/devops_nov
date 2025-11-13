@@ -29,4 +29,4 @@ EC2 instance is running in AWS.
 
 Application accessible in browser at /hello.
 
-Response shows Spring MVC HTML page.
+Response shows Spring MVC HTML page."# Terraform EC2 deployment script" 
